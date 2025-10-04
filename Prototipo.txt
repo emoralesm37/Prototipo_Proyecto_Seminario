@@ -1,0 +1,5 @@
+URL del Prototipo en Figma
+https://www.figma.com/proto/bxvgE7LRS6k26zFOUTDxE6/TEA-Movile2?node-id=0-1&t=KD5ATkqFwLttyrRF-1
+
+URL de tarea cargada a Github
+https://github.com/emoralesm37/Prototipo_Proyecto_Seminario.git
